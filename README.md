@@ -14,6 +14,12 @@ A CLI agent that:
 
 ## Setup
 
+### 0) Clone the repository
+```bash
+git clone https://github.com/Lakshya-2440/xiarch-assessment.git
+cd xiarch-assessment
+```
+
 ### 1) Install dependencies
 ```bash
 pip install -r requirements.txt
